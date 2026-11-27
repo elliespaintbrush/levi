@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "join /leviackerman <3 !",     // this is what people actually see
+        state: "join /leviackerman @ https://discord.gg/SfASGWbjpr ! <3 ",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
